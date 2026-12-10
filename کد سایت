@@ -1,0 +1,129 @@
+  
+  
+  
+  
+  
+  
+
+
+
+  
+  
+  
+  
+🤖 چت هوش مصنوعی ناشناس
+  
+  
+  
+    🟢  
+    آماده  
+    ⏰ در حال بارگذاری...  
+  
+  
+  
+  
+  
+  
+    
+  
+      
+👋 سلام! من هوش مصنوعی هستم. هر سوالی داری بپرس.
+  
+    
+  
+    
+  
+        
+      📤 ارسال  
+      🗑️  
+    
+  
+  
+  
+    
+    
+📰 اخبار سایت
+  
+    
+
+  
+    
+  
+
+🔑
+
+  
+
+  
+  
+  
+    
+🔐 ورود مالک
+  
+    
+کد مخفی خودت رو وارد کن
+  
+      
+    ورود  
+    انصراف  
+  
+  
+
+  
+  
+
+  
+  
+  
+    
+👑 پنل مدیریت
+  
+
+<h3>⏰ زمان فعالیت سایت</h3>  
+<input id="time-start" type="datetime-local">  
+<input id="time-end" type="datetime-local">  
+<button onclick="setTime()">💾 ذخیره زمان</button>  
+
+<h3>🔌 وضعیت سرور</h3>  
+<button onclick="toggleSite()" id="toggle-btn">🔴 خاموش کردن</button>  
+
+<h3>📰 ارسال خبر</h3>  
+<input id="news-title" placeholder="عنوان خبر">  
+<textarea id="news-text" placeholder="متن خبر..."></textarea>  
+<button onclick="addNews()">📤 ارسال خبر</button>  
+
+<h3>🧮 حسابدار پیشرفته</h3>  
+<div id="calc-items"></div>  
+<button onclick="addCalcRow()">➕ افزودن آیتم</button>  
+<button onclick="calculate()">🧮 محاسبه</button>  
+<div id="calc-result"></div>  
+
+<h3>⚙️ تنظیمات هوش مصنوعی</h3>  
+<div id="settings-panel">  
+  <label>کلید API (اختیاری - برای ChatGPT واقعی):  
+    <input id="api-key" type="password" placeholder="sk-..." style="max-width:180px;">  
+  </label>  
+  <label>حالت پاسخ‌دهی:  
+    <select id="ai-mode" style="max-width:180px;">  
+      <option value="local">آفلاین (پاسخ‌های آماده)</option>  
+      <option value="openai">OpenAI (نیاز به کلید)</option>  
+    </select>  
+  </label>  
+  <button onclick="saveSettings()">💾 ذخیره تنظیمات</button>  
+</div>  
+
+<h3>🔑 تغییر کد مالک</h3>  
+<input id="new-secret" type="password" placeholder="کد جدید (حداقل ۸ کاراکتر)">  
+<button onclick="changeSecret()">🔐 تغییر</button>  
+
+<hr style="margin:20px 0;border-color:#475569;">  
+<button onclick="closeModal('admin-panel')" style="background:#475569;">🚪 خروج از پنل</button>  
+
+
+  
+  
+
+  
+  
+  
+
